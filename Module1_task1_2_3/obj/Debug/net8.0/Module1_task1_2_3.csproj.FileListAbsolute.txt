@@ -1,0 +1,14 @@
+F:\Backend\DotNet\Module1_task1_2_3\bin\Debug\net8.0\Module1_task1_2_3.exe
+F:\Backend\DotNet\Module1_task1_2_3\bin\Debug\net8.0\Module1_task1_2_3.deps.json
+F:\Backend\DotNet\Module1_task1_2_3\bin\Debug\net8.0\Module1_task1_2_3.runtimeconfig.json
+F:\Backend\DotNet\Module1_task1_2_3\bin\Debug\net8.0\Module1_task1_2_3.dll
+F:\Backend\DotNet\Module1_task1_2_3\bin\Debug\net8.0\Module1_task1_2_3.pdb
+F:\Backend\DotNet\Module1_task1_2_3\obj\Debug\net8.0\Module1_task1_2_3.GeneratedMSBuildEditorConfig.editorconfig
+F:\Backend\DotNet\Module1_task1_2_3\obj\Debug\net8.0\Module1_task1_2_3.AssemblyInfoInputs.cache
+F:\Backend\DotNet\Module1_task1_2_3\obj\Debug\net8.0\Module1_task1_2_3.AssemblyInfo.cs
+F:\Backend\DotNet\Module1_task1_2_3\obj\Debug\net8.0\Module1_task1_2_3.csproj.CoreCompileInputs.cache
+F:\Backend\DotNet\Module1_task1_2_3\obj\Debug\net8.0\Module1_task1_2_3.dll
+F:\Backend\DotNet\Module1_task1_2_3\obj\Debug\net8.0\refint\Module1_task1_2_3.dll
+F:\Backend\DotNet\Module1_task1_2_3\obj\Debug\net8.0\Module1_task1_2_3.pdb
+F:\Backend\DotNet\Module1_task1_2_3\obj\Debug\net8.0\Module1_task1_2_3.genruntimeconfig.cache
+F:\Backend\DotNet\Module1_task1_2_3\obj\Debug\net8.0\ref\Module1_task1_2_3.dll
